@@ -64,6 +64,17 @@
          </div>
      </div>
 
+         <script>
+             /* slider: pictures of an unusual shape or small size are shown whole instead of filling the section */
+             document.querySelectorAll('#mainCarousel .carousel-item img').forEach(function (img) {
+                 function shape() {
+                     var r = img.naturalWidth / img.naturalHeight;
+                     img.parentNode.classList.toggle('gp-whole', r < 1.2 || r > 2.4 || img.naturalWidth < 640);
+                 }
+                 if (img.complete && img.naturalWidth) shape(); else img.addEventListener('load', shape);
+             });
+         </script>
+
      <!-- Counts of what is on this website (existing data; empty ones are not shown) -->
      @php
          $gpStats = array_filter([
