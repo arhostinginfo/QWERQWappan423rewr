@@ -7,10 +7,10 @@
              <div id="mainCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
                  <div class="carousel-inner">
                      @foreach ($slider as $i => $data)
-                         <div class="carousel-item @if ($i == 0) active @endif">@if (!empty($data->name))<span class="gp-slide-name">{{ $data->name }}</span>@endif<img
+                         <div class="carousel-item @if ($i == 0) active @endif" style="--photo: url('{{ asset('storage/' . ($data->photo ?? 'default.jpg')) }}')"><img
                                  src="{{ asset('storage/' . ($data->photo ?? 'default.jpg')) }}" class="d-block w-100"
                                  @if ($i == 0) fetchpriority="high" @else loading="lazy" @endif
-                                 alt="{{ $data->name ?? 'image' }}"></div>
+                                 alt=""></div>
                      @endforeach
                  </div>
                  @if (count($slider) > 1)
