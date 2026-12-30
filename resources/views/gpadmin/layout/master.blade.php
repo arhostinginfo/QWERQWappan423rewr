@@ -153,6 +153,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.2.96/css/materialdesignicons.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ asset('asset/css/gp-admin.css') }}?v={{ @filemtime(public_path('asset/css/gp-admin.css')) }}">
+    <link rel="stylesheet" href="{{ asset('asset/css/gp-admin-pro.css') }}?v={{ @filemtime(public_path('asset/css/gp-admin-pro.css')) }}">
 </head>
 
 <body>
