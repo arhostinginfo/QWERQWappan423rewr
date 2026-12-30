@@ -1,0 +1,123 @@
+/* Admin panel look (loaded last, both super admin and GP admin). Only colours, spacing and type. */
+:root {
+    --gp-navy-900: #080B2C; --gp-navy-800: #0D1140; --gp-orange: #F7781B; --gp-border: #E6E9F4; --gp-soft: #EEF1FA; --gp-text: #1F2937; --gp-muted: #475569;
+    /* tokens of master.css */
+    --primary: #0D1140; --primary-dark: #1D2470; --primary-rgb: 13, 17, 64; --accent: #C2410C; --accent-soft: #FFEFE8;
+    --sidebar-bg: #080B2C; --sidebar-active: #1A2060; --page-bg: #F6F7FB; --border: #E6E9F4;
+    --text-head: #0D1140; --text-body: #1F2937; --text-muted: #475569; --danger: #B91C1C; --success: #15803D;
+    --radius-lg: 16px; --font-body: "Mukta", "Noto Sans Devanagari", sans-serif; --font-display: "Mukta", "Noto Sans Devanagari", sans-serif;
+}
+body, body *:not(i) { font-family: "Fira Sans", "Mukta", "Noto Sans Devanagari", sans-serif !important; }
+body, body #page-main, body #sa-content { background: #F6F7FB !important; }
+:focus-visible { outline: 3px solid var(--gp-orange) !important; outline-offset: 2px; }
+
+/* shells: GP admin (#sidebar) and super admin (#sa-sidebar) */
+body #gp-preloader, body #sa-preloader { background: var(--gp-navy-900) !important; }
+body .spin-ring, body #sa-preloader .spin { border-top-color: var(--gp-orange); }
+body #sidebar, body #sa-sidebar { background: var(--gp-navy-900) !important; }
+body #sidebar a, body #sidebar a span, body .sa-nav-link { color: #DDE2F0 !important; font-size: .95rem; }
+body #sidebar a { min-height: 42px; border-left: 4px solid transparent !important; }
+body .sa-nav-link { min-height: 46px; border-left-width: 4px; }
+body #sidebar a i, body .sa-nav-link i { color: #A9B2CC !important; font-size: 1.15rem; }
+body #sidebar a:hover, body #sidebar a.nav-item-active, body .sa-nav-link:hover, body .sa-nav-link.active { background: #1A2060 !important; color: #fff !important; }
+body #sidebar a.nav-item-active, body .sa-nav-link.active { border-left-color: var(--gp-orange) !important; }
+body #sidebar a:hover i, body #sidebar a.nav-item-active i, body .sa-nav-link:hover i, body .sa-nav-link.active i { color: var(--gp-orange) !important; }
+body #sidebar .nav-cap-label { color: #A9B2CC !important; font-size: 12px !important; letter-spacing: .04em !important; }
+body #sidebar .brand-text { font-size: 1rem !important; }
+body #sidebar [style*="0,191,197"] { color: #FDBA8C !important; font-size: .85rem !important; }
+body #topbar [style*="0,191,197"], body .sa-user-email { background: var(--gp-soft) !important; color: var(--gp-navy-800) !important; border-color: var(--gp-border) !important; font-size: .88rem; }
+body #topbar i[style], body #sa-topbar i[style] { color: var(--gp-navy-800) !important; }
+body #topbar .overflow-hidden[style] { background: var(--gp-soft) !important; }
+body #topbar h1 { font-size: 1.2rem; color: var(--gp-navy-800) !important; }
+body #sa-topbar .sa-brand-name { color: var(--gp-navy-800); font-size: 1.1rem; }
+body .sa-avatar-btn img { border-color: var(--gp-border); }
+body #sa-menu-btn { color: var(--gp-navy-800); width: 44px; height: 44px; }
+body #sa-menu-btn:hover, body .sa-dropdown a:hover { background: var(--gp-soft); color: var(--gp-navy-800); }
+body #sa-footer { font-size: .88rem; color: var(--gp-muted); }
+
+/* cards, tables, forms, buttons shared by both panels */
+body .card, body .table-card, body .filter-card, body .form-card { border: 1px solid var(--gp-border) !important; border-radius: 16px !important; box-shadow: 0 4px 16px rgba(13, 17, 64, .06) !important; }
+body .card .card:hover { border-color: var(--gp-orange) !important; }
+body .card .round.bg-info { background: var(--gp-soft) !important; border: 2px solid var(--gp-orange); }
+body .card .round.bg-info i { color: var(--gp-navy-800); }
+body .card-body h3 { font-size: 1.45rem; font-weight: 700; }
+body .table thead th, body #gpTable thead th, body table.dataTable thead th { background: var(--gp-navy-800) !important; color: #fff !important; font-size: .9rem !important; text-transform: none !important; letter-spacing: 0 !important; border: 0 !important; }
+body .table tbody td, body #gpTable tbody td { font-size: .95rem !important; color: var(--gp-text); }
+body #gpTable tbody tr:hover { background: #FAFBFE !important; }
+body .btn { font-size: .92rem !important; font-weight: 600 !important; }
+body .btn-sm { font-size: .88rem !important; min-height: 36px; }
+body .card-body > .d-flex.justify-content-between .btn-outline-primary, body .form-group .btn-outline-primary { background: var(--gp-navy-800) !important; border-color: var(--gp-navy-800) !important; color: #fff !important; min-height: 42px; display: inline-flex; align-items: center; }
+body .btn-secondary { background: #fff !important; color: var(--gp-text) !important; border-color: #C5CBE6 !important; }
+body .btn-secondary:hover { background: var(--gp-soft) !important; filter: none !important; }
+body .form-control { border: 1px solid #C5CBE6 !important; font-size: .95rem !important; min-height: 46px; }
+body .form-control:focus { border-color: #3B47A8 !important; box-shadow: 0 0 0 3px rgba(59, 71, 168, .2) !important; }
+body label, body .form-label, body .filter-card label { font-size: .95rem !important; color: var(--gp-navy-800) !important; }
+body .invalid-feedback { font-size: .88rem !important; }
+body input:checked + .slider, body input:checked + .toggle-slider { background: #15803D; }
+body .dataTables_wrapper .dataTables_paginate .paginate_button { min-width: 40px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; font-size: .9rem !important; border: 1px solid var(--gp-border) !important; border-radius: 10px !important; color: var(--gp-text) !important; }
+body .dataTables_wrapper .dataTables_paginate .paginate_button.current, body .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover { background: var(--gp-navy-800) !important; border-color: var(--gp-navy-800) !important; color: #fff !important; }
+body .dataTables_wrapper .dataTables_info { font-size: .9rem !important; }
+
+/* super admin list and form pages */
+body .gp-page-title { padding: 4px 0 8px; }
+body .gp-page-title h3 { color: var(--gp-navy-800) !important; font-size: 1.5rem; }
+body .gp-page-title h3 i { color: var(--gp-orange); }
+body .gp-page-title .btn-title { border-color: #9AA3CF; color: var(--gp-navy-800); border-radius: 10px; min-height: 42px; font-size: .92rem; display: inline-flex; align-items: center; gap: 6px; }
+body .gp-page-title .btn-title:hover, body .gp-page-title .btn-title-primary { background: var(--gp-navy-800); border-color: var(--gp-navy-800); color: #fff; }
+body .gp-page-title .btn-title-primary:hover { background: #1D2470; border-color: #1D2470; }
+body .gp-url-pill { background: var(--gp-soft); color: var(--gp-navy-800); font-size: .88rem; }
+body .cred-block, body .days-badge, body .status-tag, body .btn-action { font-size: .86rem !important; }
+body .filter-card .filter-title { text-transform: none; font-size: 1rem; letter-spacing: 0; }
+body .table-card .table-card-header { background: #fff; }
+body .table-card .table-card-header span { color: var(--gp-muted); font-size: .92rem; }
+
+/* super admin pages: they carry their own <style> blocks, so these rules need the body prefix */
+body .stat-card { background: #fff; border: 1px solid var(--gp-border); border-left: 5px solid var(--gp-stat, #0D1140); border-radius: 16px; box-shadow: 0 4px 16px rgba(13, 17, 64, .06); }
+body .stat-card::after { display: none; }
+body .stat-card .stat-icon { background: var(--gp-soft); color: var(--gp-stat, #0D1140); }
+body .stat-card .stat-val { color: var(--gp-navy-800); }
+body .stat-card .stat-lbl, body .stat-card .stat-arrow { color: var(--gp-muted); font-size: .92rem; }
+body .sc-total { --gp-stat: #0D1140; } body .sc-active { --gp-stat: #15803D; } body .sc-inactive { --gp-stat: #B45309; } body .sc-expired { --gp-stat: #B91C1C; }
+body .dash-section-title .section-icon { background: var(--gp-navy-800); box-shadow: none; }
+body .dash-section-title h5 { color: var(--gp-navy-800); font-size: 1.4rem; }
+body .dash-section-title p { color: var(--gp-muted); font-size: .92rem; }
+body .btn-view-all { border-color: #9AA3CF; color: var(--gp-navy-800); border-radius: 10px; min-height: 44px; }
+body .btn-view-all:hover { background: var(--gp-navy-800); color: #fff; }
+body .summary-card-header { background: #fff; }
+body .summary-nav .nav-link { color: var(--gp-muted) !important; font-size: .95rem; background: transparent !important; }
+body .summary-nav .nav-link.active, body .summary-nav .nav-link:hover { color: var(--gp-navy-800) !important; border-bottom-color: var(--gp-orange) !important; }
+body .summary-table thead th { background: var(--gp-navy-800) !important; color: #fff !important; font-size: .88rem; text-transform: none; letter-spacing: 0; border: 0 !important; }
+body .summary-table tbody td, body .summary-table tfoot td { font-size: .95rem; color: var(--gp-text); }
+body .sb, body .pg-pct { font-size: .86rem; }
+
+/* list tools, paging and switches */
+body label { font-weight: 600 !important; }
+body .dataTables_length label, body .dataTables_filter label { display: inline-flex !important; align-items: center; gap: 8px; margin: 0 0 12px !important; white-space: nowrap; }
+body .dataTables_length select { width: 84px !important; background-image: none !important; }
+body .dataTables_filter input { width: 220px !important; margin-left: 0 !important; background-image: none !important; }
+body .dataTables_wrapper .pagination { gap: 4px; flex-wrap: wrap; }
+body .dataTables_wrapper .dataTables_paginate .paginate_button.page-item { border: 0 !important; background: transparent !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; min-width: 0; }
+body .pagination .page-link { min-width: 40px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--gp-border); border-radius: 10px !important; margin: 0; color: var(--gp-text); background: #fff; }
+body .pagination .page-item.active .page-link, body .pagination .page-item:not(.disabled) .page-link:hover { background: var(--gp-navy-800) !important; border-color: var(--gp-navy-800) !important; color: #fff !important; }
+body .pagination .page-item.disabled .page-link { color: var(--gp-muted); opacity: .65; }
+body .switch .slider.round { width: auto; height: auto; border-radius: 50px; line-height: 0; }
+body .table td .btn { white-space: nowrap; margin: 2px 0; }
+@media (max-width: 575px) {
+    body .dataTables_wrapper .dataTables_filter { float: none; text-align: left; }
+    body .dataTables_filter input { width: 190px !important; }
+}
+body .form-page-title .form-icon, body .btn-save { background: var(--gp-navy-800); box-shadow: none; }
+body .btn-save { min-height: 44px; border-radius: 10px; }
+body .btn-save:hover { background: #1D2470; }
+body .form-icon i, body .section-icon i, body .btn-save i, body .btn-title-primary i, body .btn-title:hover i { color: #fff !important; }
+
+/* GP admin shell: top bar buttons, and the phone drawer (its open state is the overlay's "active" class) */
+body #topbar button { background: transparent; border: 0; min-width: 44px; min-height: 44px; color: var(--gp-navy-800); }
+body #topbar button i { font-size: 1.5rem; color: var(--gp-navy-800); }
+@media (max-width: 767px) { body #sidebar-overlay.active ~ #sidebar { transform: translateX(0) !important; } }
+body .table tbody td, body .table thead th { padding: 11px 10px !important; }
+
+/* closer to the reference portal: indigo icon tiles, softer cards, orange marks the current page */
+.card, .table-card, .filter-card, .form-card, .summary-card { border-color: #ECEFF8 !important; box-shadow: 0 6px 20px rgba(13, 17, 64, .07) !important; }
+.card .round.bg-info { border: 0; border-radius: 12px !important; background: var(--gp-soft) !important; }
+.table thead tr:first-child th:first-child { border-top-left-radius: 12px; } .table thead tr:first-child th:last-child { border-top-right-radius: 12px; }

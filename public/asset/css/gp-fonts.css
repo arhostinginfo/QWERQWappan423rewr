@@ -1,0 +1,80 @@
+/* Fonts and text sizes of the public website only (same type scale as the reference portal).
+   Fira Sans for Latin and digits, Mukta for Marathi. Sizes are rem so A+ / A- keep working.
+   No colours or layout here; remove the <link> to this file to go back to the old fonts. */
+html { font-size: 16px; }
+html body, body :is(h1, h2, h3, h4, h5, h6), body button, body input, body select, body textarea, body .btn, body .leaflet-container { font-family: "Fira Sans", "Mukta", "Noto Sans Devanagari", sans-serif; }
+html body { font-size: 1rem; line-height: 1.6; }
+/* top bar, header, menu */
+body .utility-bar span:not(.theme-toggle) { font-size: .8rem; font-weight: 400 !important; line-height: 1.6; }
+body .utility-bar .btn { font-size: .8rem; font-weight: 600; line-height: 1.5; }
+body #lang-toggle { font-size: .8rem !important; font-weight: 600 !important; line-height: 1.5; }
+body .site-title { font-size: 1.35rem; font-weight: 700; line-height: 1.6875rem; }
+body .navbar .nav-link { font-size: .9rem; font-weight: 500; line-height: 1.6; }
+body .dropdown-item { font-size: .875rem; font-weight: 500; line-height: 1.25rem; }
+/* section titles */
+body .section-title { font-size: 1.7rem; font-weight: 700; line-height: 2rem; letter-spacing: -.025em; }
+body #photo-gallary .section-title, body #video-gallary .section-title { font-size: 1.25rem; line-height: 1.75rem; }
+/* the state group */
+body .sl-group { font-size: .75rem; font-weight: 700; line-height: 1rem; letter-spacing: .025em; }
+body .sl-card h4 { font-size: .875rem; font-weight: 700; line-height: 1.25rem; letter-spacing: -.025em; }
+body .sl-card p { font-size: .75rem; line-height: 1rem; }
+/* tables, forms, buttons */
+body .card-section .table th, body table.dataTable thead th { font-size: .85rem; font-weight: 600; line-height: 1.6; }
+body .card-section .table td, body table.dataTable tbody td { font-size: .92rem; font-weight: 400; line-height: 1.6; }
+body .dataTables_wrapper .dataTables_info, body .dataTables_wrapper .dataTables_paginate { font-size: .875rem; }
+body .form-label { font-size: .875rem; font-weight: 600; line-height: 1.25rem; }
+body .form-control, body .form-select { font-size: 1rem; line-height: 1.6; }
+body form .btn-primary { font-size: 1.125rem; font-weight: 700; line-height: 1.75rem; }
+body .card-section .btn-sm, body a.one_rem.btn { font-size: .875rem; font-weight: 600; line-height: 1.25rem; }
+/* important links */
+body #mopr .accordion-button { font-size: .92rem; font-weight: 600; line-height: 1.6; }
+body #mopr h2.one_rem { font-size: .88rem; font-weight: 400; line-height: 1.6; }
+/* footer */
+body footer h5 { font-size: 1.5rem; font-weight: 700; line-height: 2rem; }
+body footer p { font-size: .875rem; line-height: 1.25rem; }
+body footer a { font-size: .95rem; line-height: 1.6; }
+body footer div.text-center, body footer div.text-center * { font-size: .8rem !important; line-height: 1.6; }
+/* only in this project */
+body .site-subtitle { font-size: .875rem; line-height: 1.25rem; }
+body .marquee-text { font-size: .95rem; font-weight: 400; line-height: 1.6; }
+body #welcome .container > h4 { font-size: 2.3rem; font-weight: 700; line-height: 1.25; letter-spacing: -.025em; }
+body #welcome h5 { font-size: 1.05rem; font-weight: 700; line-height: 1.5rem; }
+body #welcome p, body #welcome li { font-size: 1.05rem; line-height: 1.85; }
+body .gallery-photo-name { font-size: .95rem; font-weight: 500; line-height: 1.25rem; }
+body .card-section .text-center > img.rounded-circle + div { font-size: .875rem !important; font-weight: 700 !important; line-height: 1.25rem; letter-spacing: -.025em; }
+body .card-section .text-center > img.rounded-circle + div + div { font-size: .75rem !important; font-weight: 400 !important; line-height: 1rem; }
+body .place-hero__name { font-size: 1.05rem; font-weight: 700; line-height: 1.5rem; }
+body .place-hero__desc { font-size: 1rem; line-height: 1.6; }
+body .place-hero__badge { font-size: .75rem; line-height: 1rem; }
+body .tax-action-btn, body .tax-action-btn-disabled { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+/* list and gallery pages */
+body .gallery-topbar .gp-name, body .list-topbar .gp-name { font-size: 1.35rem; font-weight: 700; line-height: 1.6875rem; }
+body .gallery-topbar .gal-title, body .list-topbar .sub { font-size: .875rem; line-height: 1.25rem; }
+body .btn-home, body .btn-close-tab, body .section-tabs a, body .row-btn { font-size: .875rem; font-weight: 600; line-height: 1.25rem; }
+body .gallery-heading, body .list-heading { font-family: "Fira Sans Condensed", "Mukta", "Fira Sans", sans-serif; font-size: 2.2rem; font-weight: 700; line-height: 1.25; }
+body .count-badge { font-family: "Fira Sans", "Mukta", sans-serif; font-size: .75rem !important; }
+body .gal-photo-card .gal-name, body .gal-video-card .gal-name { font-size: .95rem; font-weight: 500; line-height: 1.25rem; }
+body .person-name { font-size: .875rem; font-weight: 700; line-height: 1.25rem; letter-spacing: -.025em; }
+body .person-role { font-size: .75rem; font-weight: 400; line-height: 1rem; }
+body .person-contact { font-size: .8rem; line-height: 1.25rem; }
+body .row-text { font-size: .92rem; font-weight: 500; line-height: 1.6; }
+body .row-date .d { font-size: .95rem; font-weight: 700; line-height: 1.6; } body .row-date .m { font-size: .6rem; font-weight: 600; line-height: 1.6; }
+body .gallery-footer, body .list-footer { font-size: .8rem; line-height: 1.6; }
+/* "inactive" and "not found" pages */
+body .card-body h1 { font-family: "Fira Sans Condensed", "Mukta", "Fira Sans", sans-serif; font-size: 2.2rem; font-weight: 700; line-height: 1.25; }
+body .status-pill { font-size: .75rem; } body .gp-badge { font-size: .95rem; }
+body .info-box p, body .contact-box p, body .contact-box a { font-size: .875rem; }
+body .hint, body .card-footer-strip p { font-size: .8rem; }
+@media (max-width: 767px) {
+    body .site-title, body .list-topbar .gp-name, body .gallery-topbar .gp-name { font-size: 1.125rem; line-height: 1.40625rem; }
+    body .site-subtitle, body .list-topbar .sub, body .gallery-topbar .gal-title { font-size: .75rem; line-height: .9375rem; }
+    body .section-title { font-size: 1.5rem; }
+    body .sl-card h4 { font-size: .78rem; line-height: 1.375; } body .sl-card p { font-size: .7rem; line-height: 1.375; }
+    body footer h5 { font-size: 1.25rem; line-height: 1.75rem; }
+    body #welcome .container > h4 { font-size: 1.9rem; }
+    body .gallery-photo-name, body .gal-photo-card .gal-name, body .gal-video-card .gal-name { font-size: .875rem; }
+    body .card-section .text-center > img.rounded-circle + div, body .person-name { font-size: .78rem !important; line-height: 1.375; }
+    body .card-section .text-center > img.rounded-circle + div + div, body .person-role { font-size: .7rem !important; line-height: 1.375; }
+    body .gallery-heading, body .list-heading, body .card-body h1 { font-size: 1.5rem; }
+    body .card-section .table th, body .card-section .table td { font-size: .8rem; }
+}

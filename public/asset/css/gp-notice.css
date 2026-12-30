@@ -1,0 +1,14 @@
+/* "Inactive" and "not found" pages, same colours as the public website. Look only. */
+body.gp-notice-page { background: #F6F7FB; color: #1F2937; }
+.gp-notice-page .wrapper { max-width: 600px; }
+.gp-notice-page .card { border: 1px solid #E6E9F4; border-radius: 16px; box-shadow: 0 10px 30px rgba(13, 17, 64, .1); }
+.gp-notice-head { display: flex; align-items: center; justify-content: center; gap: 14px; background: #080B2C; color: #fff; padding: 16px 20px; font-weight: 700; line-height: 1.4; }
+.gp-notice-head img { height: 54px; width: auto; filter: brightness(0) invert(1); } .gp-notice-head small { display: block; font-size: .75rem; font-weight: 500; color: #DDE2F0; }
+.gp-notice-page .icon-wrap { background: #EEF1FA; box-shadow: none; } .gp-notice-page .icon-wrap svg { stroke: #0D1140; }
+.gp-notice-page h1 { color: #0D1140; }
+.gp-notice-page .gp-badge, .gp-notice-page .status-pill { background: #EEF1FA; border-color: #C5CBE6; color: #0D1140; }
+.gp-notice-page .description, .gp-notice-page .info-box p, .gp-notice-page .contact-box p { color: #475569; }
+.gp-notice-page .info-box, .gp-notice-page .contact-box { background: #FAFBFE; border: 1px solid #E6E9F4; }
+.gp-notice-page .contact-box a { background: #0D1140; min-height: 44px; } .gp-notice-page .contact-box a:hover { background: #1D2470; }
+.gp-notice-page .card-footer-strip { background: #FAFBFE; border-color: #E6E9F4; } .gp-notice-page .card-footer-strip p { color: #475569; }
+@media (max-width: 480px) { .gp-notice-page .card-body { padding: 30px 18px 24px; } }
